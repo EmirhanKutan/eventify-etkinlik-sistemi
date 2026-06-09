@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En güncel e-spor turnuvaları, konserler ve organizasyon biletleri">
+    <title>Eventify | Etkinlik ve Organizasyon Sistemi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Eventify</h1>
+            </div>
+            <ul>
+                <li><a href="#anasayfa">Ana Sayfa</a></li>
+                <li><a href="#etkinlikler">Etkinlikler</a></li>
+                <li><a href="#kayit">Kayıt Ol</a></li>
+            </ul>
+            <button id="tema-degistir">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="anasayfa">
+            <h2>Şehrin En İyi Etkinlikleri</h2>
+            <p>Rap konserlerinden CS2 turnuvalarına kadar aradığın tüm organizasyonlar burada. Biletini al, yerini ayırt!</p>
+        </section>
+        
+        <section id="etkinlikler">
+            <h2>Yaklaşan Etkinlikler</h2>
+            
+            <div style="margin-bottom: 20px; display: flex; gap: 10px; justify-content: center;">
+                <button onclick="etkinlikFiltrele('hepsi')" style="padding: 8px 15px; cursor: pointer; border-radius: 5px; border: none; background: #333; color: white;">Tümü</button>
+                <button onclick="etkinlikFiltrele('espor')" style="padding: 8px 15px; cursor: pointer; border-radius: 5px; border: none; background: #ff4757; color: white;">E-Spor</button>
+                <button onclick="etkinlikFiltrele('konser')" style="padding: 8px 15px; cursor: pointer; border-radius: 5px; border: none; background: #ff4757; color: white;">Konserler</button>
+            </div>
+
+            <div class="etkinlik-grid" id="etkinlik-listesi">
+                <div class="etkinlik-kart" data-kategori="espor">
+                    <h3>Büyük CS2 Turnuvası</h3>
+                    <p>Tarih: 15 Haziran 2026</p>
+                    <p>Yer: Sakarya E-Spor Arena</p>
+                </div>
+                <div class="etkinlik-kart" data-kategori="konser">
+                    <h3>Yaz Sonu Rap Fest</h3>
+                    <p>Tarih: 20 Ağustos 2026</p>
+                    <p>Yer: Açık Hava Sahnesi</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kayit">
+            <h2>Etkinlik Kayıt Formu</h2>
+            <form id="kayit-formu">
+                <input type="text" id="kullanici-adi" placeholder="Adınız Soyadınız">
+                <input type="email" id="kullanici-eposta" placeholder="E-Posta Adresiniz">
+                <button type="submit">Kayıt Ol</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Eventify Organizasyon. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
